@@ -1,5 +1,0 @@
-const text="เค้าขอโทษนะ... เค้าจะรับฟังเธอให้มากขึ้น และจะอยู่ข้างๆเธอเสมอ 🤍";
-let i=0;function type(){if(i<text.length){typing.textContent+=text[i++];setTimeout(type,45)}};setTimeout(type,1800);
-setInterval(()=>{let e=document.createElement("div");e.className="fall";e.textContent=["🌸","🤍","💖","🌷"][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+"vw";e.style.fontSize=(20+Math.random()*20)+"px";e.style.animationDuration=(3+Math.random()*3)+"s";document.body.appendChild(e);setTimeout(()=>e.remove(),7000)},180);
-function forgive(){for(let i=0;i<180;i++){let h=document.createElement("div");h.textContent="💖";h.style.position="fixed";h.style.left="50vw";h.style.top="50vh";document.body.appendChild(h);let x=(Math.random()-.5)*900,y=(Math.random()-.5)*700;h.animate([{transform:"translate(0,0) scale(1)"},{transform:`translate(${x}px,${y}px) scale(1.8)`,opacity:0}],{duration:1400});setTimeout(()=>h.remove(),1400)}
-final.innerHTML="Mission Complete 💘<br>เย้! ได้กอดคนดีแล้ว 🧸🤍";document.getElementById("bear").textContent="🧸💞";}
